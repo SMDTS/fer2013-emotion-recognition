@@ -1,0 +1,10 @@
+.venv/
+__pycache__/
+*.pyc
+.vscode/
+.DS_Store
+
+data/*
+!data/.gitkeep
+checkpoints/*
+!checkpoints/.gitkeep
