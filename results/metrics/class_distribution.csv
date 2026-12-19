@@ -1,0 +1,8 @@
+class,train,validation,test
+angry,3596,399,958
+disgust,392,44,111
+fear,3687,410,1024
+happy,6493,722,1774
+neutral,4469,496,1233
+sad,4347,483,1247
+surprise,2854,317,831
