@@ -1,0 +1,23 @@
+# Baseline settings. Experiment configs should change one thing only.
+experiment_name: baseline
+seed: 42
+
+data:
+  train_dir: data/train
+  test_dir: data/test
+  image_size: 48
+  val_split: 0.1
+  batch_size: 64
+  num_workers: 2
+  augment: false
+
+model:
+  name: baseline
+  num_classes: 7
+
+training:
+  epochs: 30
+  optimizer: adam
+  learning_rate: 0.001
+  weight_decay: 0.0
+  class_weights: false
