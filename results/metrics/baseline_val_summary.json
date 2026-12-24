@@ -1,0 +1,9 @@
+{
+  "experiment": "baseline",
+  "split": "val",
+  "best_epoch": 28,
+  "accuracy": 0.5611,
+  "macro_precision": 0.5461,
+  "macro_recall": 0.5228,
+  "macro_f1": 0.5289
+}
