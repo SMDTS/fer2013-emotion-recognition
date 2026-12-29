@@ -12,15 +12,9 @@ from torch import nn
 from tqdm import tqdm
 
 from src.dataset import CLASS_NAMES, get_dataloaders
+from src.losses import build_criterion
 from src.models import build_model
 from src.utils import get_device, load_config, set_seed
-
-
-def build_criterion(config):
-    """Create the loss function."""
-    if config["training"]["class_weights"]:
-        raise NotImplementedError("Added later in the exp/class-weights branch.")
-    return nn.CrossEntropyLoss()
 
 
 def build_optimizer(model, config):
@@ -66,7 +60,10 @@ def train(config):
 
     train_loader, val_loader, _ = get_dataloaders(config)  # the test set is not used here
     model = build_model(config).to(device)
-    criterion = build_criterion(config)
+    criterion = build_criterion(config, train_loader.dataset, device)
+    # Validation always uses the standard loss, so the validation loss of every
+    # experiment can be compared with the baseline.
+    val_criterion = nn.CrossEntropyLoss()
     optimizer = build_optimizer(model, config)
 
     checkpoint_path = Path("checkpoints") / f"{name}.pt"
@@ -82,7 +79,7 @@ def train(config):
     for epoch in range(1, epochs + 1):
         start = time.time()
         train_loss, train_acc = run_epoch(model, train_loader, criterion, device, optimizer)
-        val_loss, val_acc = run_epoch(model, val_loader, criterion, device)
+        val_loss, val_acc = run_epoch(model, val_loader, val_criterion, device)
 
         history.append({
             "epoch": epoch,
