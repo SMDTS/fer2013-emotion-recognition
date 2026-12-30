@@ -1,0 +1,8 @@
+,angry,disgust,fear,happy,neutral,sad,surprise
+angry,201,2,32,30,45,77,12
+disgust,6,17,2,7,2,10,0
+fear,36,0,157,21,49,95,52
+happy,18,0,12,612,37,29,14
+neutral,23,0,24,46,300,95,8
+sad,41,0,52,39,77,267,7
+surprise,10,1,25,22,6,6,247
