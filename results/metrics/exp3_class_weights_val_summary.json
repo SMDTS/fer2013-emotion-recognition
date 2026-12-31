@@ -1,0 +1,9 @@
+{
+  "experiment": "exp3_class_weights",
+  "split": "val",
+  "best_epoch": 11,
+  "accuracy": 0.5333,
+  "macro_precision": 0.515,
+  "macro_recall": 0.5056,
+  "macro_f1": 0.506
+}
