@@ -1,0 +1,9 @@
+{
+  "experiment": "exp1_augmentation",
+  "split": "val",
+  "best_epoch": 30,
+  "accuracy": 0.6249,
+  "macro_precision": 0.6118,
+  "macro_recall": 0.5664,
+  "macro_f1": 0.5758
+}
