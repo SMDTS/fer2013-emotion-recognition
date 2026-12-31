@@ -1,0 +1,9 @@
+{
+  "experiment": "exp4_bn_dropout",
+  "split": "val",
+  "best_epoch": 24,
+  "accuracy": 0.6273,
+  "macro_precision": 0.6462,
+  "macro_recall": 0.5796,
+  "macro_f1": 0.5976
+}
